@@ -1,0 +1,17 @@
+2025-12-08 19:17:14 [main] WARN  org.example.game.GameController - Érvénytelen lépési kísérlet: A mező már foglalt: f6
+2025-12-08 19:17:22 [main] INFO  org.example.game.GameController - Játékos lépett: e6
+2025-12-08 19:17:22 [main] INFO  org.example.game.GameController - Gép lépett: f5
+2025-12-08 19:17:26 [main] INFO  org.example.game.GameController - Játékos lépett: d6
+2025-12-08 19:17:26 [main] INFO  org.example.game.GameController - Gép lépett: e5
+2025-12-08 19:17:27 [main] INFO  org.example.game.GameController - Játékos lépett: c6
+2025-12-08 19:17:27 [main] INFO  org.example.game.GameController - Gép lépett: c7
+2025-12-08 19:17:30 [main] INFO  org.example.game.GameController - Játékos lépett: b6
+2025-12-08 19:17:30 [main] INFO  org.example.db.DatabaseManager - Győzelem rögzítve: Lajos
+2025-12-08 19:41:29 [main] INFO  org.example.game.GameController - Játékos lépett: g5
+2025-12-08 19:41:29 [main] INFO  org.example.game.GameController - Gép lépett: g4
+2025-12-08 19:41:32 [main] INFO  org.example.game.GameController - Játékos lépett: h4
+2025-12-08 19:41:32 [main] INFO  org.example.game.GameController - Gép lépett: f5
+2025-12-08 19:41:33 [main] INFO  org.example.game.GameController - Játékos lépett: i3
+2025-12-08 19:41:33 [main] INFO  org.example.game.GameController - Gép lépett: e4
+2025-12-08 19:41:36 [main] INFO  org.example.game.GameController - Játékos lépett: j2
+2025-12-08 19:41:36 [main] INFO  org.example.db.DatabaseManager - Győzelem rögzítve: Elemér
